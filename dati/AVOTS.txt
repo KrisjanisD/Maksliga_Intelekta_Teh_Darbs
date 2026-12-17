@@ -1,0 +1,11 @@
+Datu avots:
+https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
+
+Oriģinālā lejupielādes fails: https://archive.ics.uci.edu/static/public/601/ai4i+2020+predictive+maintenance+dataset.zip
+
+Šajā repozitorijā CSV saglabāts no publiski pieejama GitHub spoguļa:
+https://raw.githubusercontent.com/omhiwarkar24-rgb/adaptive_cloud_project/main/data/maintenance/ai4i2020.csv
+
+Lejupielādes datums: 2026-12-17
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
